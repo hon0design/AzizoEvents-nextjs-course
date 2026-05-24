@@ -19,7 +19,7 @@ const martianMono = Martian_Mono({
 
 export const metadata: Metadata = {
   title: "Azizo Event",
-  description: "The Hub for Digital Events You mustn't Miss",
+  description: "The Hub for Creative Events You mustn't Miss",
 };
 
 export default function RootLayout({
